@@ -1,5 +1,4 @@
 
-## Requesting Authorisation 
 
 When you are going to be accessing the microphone you must check that your application has been allowed access. 
 To this end the extension provides several helpers to check and request access to the microphone and to the file system to save images. 

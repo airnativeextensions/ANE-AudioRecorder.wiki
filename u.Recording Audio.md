@@ -1,8 +1,6 @@
 
-## Recording Audio
 
-
-### Start
+## Start
 
 To start recording audio you create an instance of the `AudioRecorderOptions` and call `start`.
 
@@ -19,7 +17,7 @@ options.audioEncoding = AudioEncoder.AAC;
 AudioRecorder.service.start( options );
 ```
 
-### Stop
+## Stop
 
 Once you have finished recording you call the `stop` function to complete the recording.
 
@@ -28,7 +26,7 @@ AudioRecorder.service.stop();
 ```
 
 
-### Events
+## Events
 
 There are several events that are dispatched at various points through the recording
 defined by the `AudioRecorderEvent` class.
